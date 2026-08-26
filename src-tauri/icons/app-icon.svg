@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Полей ме!">
+  <rect width="512" height="512" rx="112" fill="#0b5d7c"/>
+  <path d="M256 82c-33 58-111 139-111 230 0 65 50 118 111 118s111-53 111-118C367 221 289 140 256 82Z" fill="white"/>
+  <path d="M247 333c-28-21-41-57-29-90 15 3 45 16 58 42 13-38 44-62 77-69 6 64-32 119-96 127-3 24-1 43 5 60h-27c-4-22-4-46 2-70 3 0 7 0 10 0Z" fill="#479c4d"/>
+  <path d="M268 321c18-34 42-60 70-83M248 324c-2-29-8-51-19-69" fill="none" stroke="#104a17" stroke-width="12" stroke-linecap="round"/>
+</svg>

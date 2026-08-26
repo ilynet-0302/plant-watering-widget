@@ -1,0 +1,38 @@
+# JavaScript dependencies and package-manager output
+node_modules/
+.pnpm-store/
+*.log
+pnpm-debug.log*
+npm-debug.log*
+
+# Frontend and Tauri build output
+dist/
+src-tauri/target/
+src-tauri/gen/
+
+# Local setup tools and generated installers
+.tools/
+design/
+*.msi
+*.msix
+*-setup.exe
+
+# Platform icons not used by the Windows NSIS build
+src-tauri/icons/android/
+src-tauri/icons/ios/
+src-tauri/icons/64x64.png
+src-tauri/icons/icon.icns
+src-tauri/icons/Square*Logo.png
+src-tauri/icons/StoreLogo.png
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
