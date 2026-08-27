@@ -108,7 +108,3 @@ src-tauri/              Tauri конфигурация и Rust desktop инте�
 docs/screenshots/       изображения за документацията
 scripts/                локални build команди за Windows
 ```
-git add .
-git status --short
-git commit -m "Initial public release"
-```
