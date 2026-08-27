@@ -108,15 +108,6 @@ src-tauri/              Tauri конфигурация и Rust desktop инте�
 docs/screenshots/       изображения за документацията
 scripts/                локални build команди за Windows
 ```
-
-## Какво се commit-ва
-
-Commit-вайте source кода, тестовете, `public/`, `docs/`, конфигурационните файлове, `pnpm-lock.yaml`, `src-tauri/Cargo.lock`, `.gitignore` и `.gitattributes`.
-
-Не commit-вайте `node_modules/`, `dist/`, `src-tauri/target/`, `src-tauri/gen/`, `.tools/`, работната `design/` папка, неизползваните mobile/store icons, `.env` файлове, локални logs или генерирани installers. Тези пътища вече са покрити от `.gitignore`.
-
-```powershell
-git init -b main
 git add .
 git status --short
 git commit -m "Initial public release"
